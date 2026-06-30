@@ -36,6 +36,7 @@ int main(int argc, char** argv)
         return -1;
     }
 
+    
     iSocketClient = (int)socket(AF_INET, SOCK_STREAM, 0);
 
     tSocketServerAddr.sin_family = AF_INET;
