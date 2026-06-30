@@ -1,0 +1,95 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.42.0.0
+Copyright (C) 2025 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 11 11, 11, LIC=9WSKC-7NG4W-SBTEJ-UFWWQ-9HMED-H48KZ
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.42.0.0
+Toolchain Path:  D:\keil5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.42.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.3.0.0
+Dialog DLL:      TCM.DLL V1.56.6.0
+ 
+<h2>Project:</h2>
+C:\Users\11351\Desktop\Socket_FreeRTOS\UART_FreeRTOS\MDK-ARM\UART_FreeRTOS.uvprojx
+Project File Date:  06/27/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\keil5\ARM\ARMCC\Bin'
+Build target 'UART_FreeRTOS'
+compiling tcp_server_test.c...
+..\Middlewares\at_socket\at_command.h(10): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\at_socket\tcp_client_test.h(8): warning:  #1295-D: Deprecated declaration test_init - give arg types
+  void test_init();
+..\Middlewares\at_socket\tcp_client_test.h(9): warning:  #1295-D: Deprecated declaration TCP_cline_task_Create - give arg types
+  void  TCP_cline_task_Create();
+..\Middlewares\at_socket\tcp_server_test.h(8): warning:  #1295-D: Deprecated declaration TCP_server_task_Create - give arg types
+  void TCP_server_task_Create();
+..\Middlewares\at_socket\tcp_server_test.c(13): warning:  #177-D: variable "dev"  was declared but never referenced
+  static UART_Device *dev=NULL;
+..\Middlewares\at_socket\tcp_server_test.c: 5 warnings, 0 errors
+compiling esp8266.c...
+..\Middlewares\at_socket\at_command.h(10): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\at_socket\tcp_client_test.h(8): warning:  #1295-D: Deprecated declaration test_init - give arg types
+  void test_init();
+..\Middlewares\at_socket\tcp_client_test.h(9): warning:  #1295-D: Deprecated declaration TCP_cline_task_Create - give arg types
+  void  TCP_cline_task_Create();
+..\Middlewares\at_socket\esp8266.h(21): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Middlewares\at_socket\esp8266.c(42): warning:  #68-D: integer conversion resulted in a change of sign
+          if (0 !=  UART_Recv(ptUARTDev, &data, portMAX_DELAY)) {
+..\Middlewares\at_socket\esp8266.c(104): warning:  #68-D: integer conversion resulted in a change of sign
+           if (0 != UART_Recv(ptUARTDev, &data, portMAX_DELAY)) {
+..\Middlewares\at_socket\esp8266.c(175): warning:  #188-D: enumerated type mixed with another type
+  	HAL_GPIO_WritePin(AT_RST_GPIO_Port,AT_RST_Pin,0);
+..\Middlewares\at_socket\esp8266.c(177): warning:  #188-D: enumerated type mixed with another type
+  	HAL_GPIO_WritePin(AT_RST_GPIO_Port,AT_RST_Pin,1);
+..\Middlewares\at_socket\esp8266.c(369): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "int8_t *"
+      if (at_exec_cmd(ptDev, cmd, NULL, 0, NULL, AT_TIMEOUT))
+..\Middlewares\at_socket\esp8266.c(373): warning:  #940-D: missing return statement at end of non-void function "esp8266_closesocket" 
+  }
+..\Middlewares\at_socket\esp8266.c(751): warning:  #767-D: conversion from pointer to smaller integer
+      uint16_t hw_socket = (uint16_t)ptSocket->user_data;
+..\Middlewares\at_socket\esp8266.c: 11 warnings, 0 errors
+linking...
+Program Size: Code=43828 RO-data=12784 RW-data=4408 ZI-data=46680  
+FromELF: creating hex file...
+"UART_FreeRTOS\UART_FreeRTOS.axf" - 0 Error(s), 16 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                https://www.keil.com/pack/ARM.CMSIS.6.1.0.pack
+                ARM::CMSIS@6.1.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 6.1.0
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32F4xx_DFP.3.0.0.pack
+                Keil::STM32F4xx_DFP@3.0.0
+                STMicroelectronics STM32F4 Series Device Support
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/_UART_FreeRTOS
+  D:/keil5/Packs/ARM/CMSIS/6.1.0/CMSIS/Core/Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE@6.1.0
+      Include file:  CMSIS/Core/Include/tz_context.h
+Build Time Elapsed:  00:00:02
+</pre>
+</body>
+</html>
